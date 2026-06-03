@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+body {
+    background-color: rgb(202, 193, 178);
+    color: rgb(0, 0, 0);
+    min-height: 100vh;
+}
+
+#encabezado {
+    background-color: rgb(180, 171, 157);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 30px 20px;
+}
+
+#encabezado h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+#subtitulo {
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+}
+
+#principal {
+    max-width: 1100px;
+    margin: 10px auto;
+    padding: 20px 24px;
+}
+
+#controles {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+#buscador {
+    flex: 1;
+    padding: 10px 16px;
+    font-size: 16px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 4px;
+}
+
+#buscador:focus {
+    background-color: rgb(245, 241, 236);
+}
+
+button {
+    padding: 10px 16px;
+    font-size: 16px;
+    background-color: rgb(200, 187, 165);
+    color: rgb(0, 0, 0);
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(180, 171, 157);
+}
+
+#estado {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 16px;
+    color: rgb(0, 0, 0);
+}
+
+#noticias {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* placeholder para las tarjetas, toca regresar para cambiar */
+
+.tarjeta {
+  background-color: rgb(235, 233, 228);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgb(180, 171, 157);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tarjeta:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.tarjeta-contenido {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.tarjeta-fuente {
+  font-size: 12px;
+  color: rgb(83, 68, 45);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+
+.tarjeta-titulo {
+  font-size: 16px;
+  font-weight: bold;
+  color: rgb(34, 34, 34);
+  margin-bottom: 12px;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.tarjeta-titulo:hover {
+  color: #1e3a5f;
+}
+
+.tarjeta-descripcion {
+  font-size: 14px;
+  color: #4a4a4a;
+  line-height: 1.6;
+  flex: 1;
+}
+
+.tarjeta-fecha {
+  font-size: 12px;
+  color: #4a4a4a;
+  margin-top: 16px;
+}
+
+@media (max-width: 768px) {
+  #noticias {
+    grid-template-columns: 1fr;
+  }
+}
